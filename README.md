@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi 👋, I'm Pushpendra Kurrey
 
-<!--
-**PushpendraKurreY/PushpendraKurreY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 ECE Student at IIT Guwahati  
+💻 Passionate about AI/ML, Web Development & Open Source  
+🚀 GSSoC Contributor  
+🌱 Currently learning Web Development, DSA and Machine Learning  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- C
+- C++
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+---
+
+## 📌 Goals
+- Build impactful real-world projects
+- Become strong in AI/ML
+- Contribute to Open Source
+- Crack top internships
+
+---
+
+## 📫 Connect With Me
+- GitHub: https://github.com/PushpendraKurreY
+- LinkedIn: https://www.linkedin.com/in/pushpendra-kurrey
